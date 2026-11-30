@@ -1,0 +1,30 @@
+{
+  "name": "seojen-turkce-seo",
+  "version": "1.0.0",
+  "description": "Türkçe metinler için URL kısa adı (slug) üreten ve başlık / meta açıklama uzunluğunu denetleyen bağımlılıksız yardımcı.",
+  "type": "module",
+  "main": "index.js",
+  "exports": "./index.js",
+  "files": [
+    "index.js"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "seo",
+    "turkce",
+    "turkish",
+    "slug",
+    "meta-description",
+    "title"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SeojenBilisim/Seojen.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
