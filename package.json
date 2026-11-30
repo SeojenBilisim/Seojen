@@ -23,6 +23,11 @@
     "type": "git",
     "url": "git+https://github.com/SeojenBilisim/Seojen.git"
   },
+  "homepage": "https://github.com/SeojenBilisim/Seojen#readme",
+  "bugs": {
+    "url": "https://github.com/SeojenBilisim/Seojen/issues"
+  },
+  "author": "Seojen Bilişim (https://seojen.com)",
   "license": "MIT",
   "engines": {
     "node": ">=18"

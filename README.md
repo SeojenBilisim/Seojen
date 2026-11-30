@@ -12,12 +12,16 @@ Node.js 18 ve üzerinde, ayrıca tarayıcıda çalışır.
 
 Genel amaçlı slug araçları `ı`, `İ`, `ğ`, `ş` gibi harflerde hata yapabilir; özellikle büyük `I` ve `İ` harfleri sorun çıkarır. Bu yardımcı yalnızca Türkçe için yazıldı: `IĞDIR` girdisinden `igdir` üretir.
 
+## Kurulum
+
+```
+npm install seojen-turkce-seo
+```
+
 ## Kullanım
 
-Depoyu indirin ve `index.js` dosyasını projenize ekleyin:
-
 ```js
-import { slug, baslikKontrol, aciklamaKontrol } from './index.js';
+import { slug, baslikKontrol, aciklamaKontrol } from 'seojen-turkce-seo';
 
 slug('SEO Nedir? Nasıl Yapılır!');
 // 'seo-nedir-nasil-yapilir'
